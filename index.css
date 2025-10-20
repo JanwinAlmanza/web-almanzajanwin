@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional global tweaks */
+html, body, #root {
+  height: 100%;
+}
+
+/* smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
